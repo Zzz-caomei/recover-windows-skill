@@ -1,0 +1,4 @@
+interface:
+  display_name: "恢复窗口"
+  short_description: "恢复 Codex 历史终端窗口并自动续接聊天会话流程"
+  default_prompt: "Use $recover-windows to restore prior Codex Terminal windows and resume the correct sessions with the current API environment."

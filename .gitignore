@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env
+*.env
+*.pem
+*.key
+*.conf
+*.mobileconfig
+
+# Local scratch data
+tmp/
+tmp-*/
+logs/
+*.log
+
