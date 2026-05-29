@@ -1,16 +1,16 @@
-# recover-windows-skill
+# recover-codex-sessions-skill
 
-A Codex skill for recovering interrupted or stale Codex Terminal windows and resuming the right project sessions after API key, base URL, or shell environment changes.
+A Codex skill for recovering interrupted or stale macOS Terminal sessions and resuming the right project conversations after API key, base URL, or shell environment changes.
 
 ## What It Does
 
-`recover-windows` helps a new Codex window inspect old macOS Terminal windows, map each window to its live Codex process and session file, and reopen the correct `codex resume` commands.
+`recover-windows` helps a new Codex window inspect old macOS Terminal tabs, map each tab to its live Codex process and session file, and reopen the correct `codex resume` commands.
 
 It is useful when:
 
 - You changed `OPENAI_API_KEY`, `OPENAI_BASE_URL`, or other shell environment settings.
 - Existing Codex windows keep using stale API settings.
-- Multiple Terminal windows are open and it is unclear which session belongs to which project.
+- Multiple Terminal tabs or windows are open and it is unclear which session belongs to which project.
 - A project was half-finished in an old window and you want a new window to continue from the correct conversation.
 - You want to recreate active Codex windows, then optionally stop and close the stale ones.
 
@@ -96,7 +96,7 @@ python3 scripts/restore_codex_windows.py restore \
 - Use `--bypass-approvals-and-sandbox` only when you explicitly want that behavior on your own trusted machine.
 - Do not use `--stop-old` or `--close-old` until the mapping looks correct.
 - Do not use this on unrelated Terminal workloads.
-- Review script output before allowing it to open or close Terminal windows.
+- Review script output before allowing it to open or close Terminal tabs or windows.
 
 ## Limitations
 
